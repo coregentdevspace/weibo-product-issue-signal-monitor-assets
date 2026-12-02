@@ -1,0 +1,1186 @@
+[
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_1",
+    "brand": "小米",
+    "product": "小米SU7",
+    "matchedTerms": [
+      "小米SU7"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5371596952830038",
+    "sourceUrl": "https://m.weibo.cn/detail/5371596952830038",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:53:33.648Z",
+    "sourcePublishedAt": "2026-12-02T00:40:00Z",
+    "sourcePublishedAtText": "13分钟前",
+    "evidenceTextZh": "…全辅助罢工”，车主苦等配件半个月无果】据小强热线报道：近日，重庆车主唐先生向媒体反映，自己一年前花费30万元购买的小米SU7，在西藏自驾游途中突发故障，车辆核心安全辅助功能全部失效，行程被迫中断，而维修所需的摄像头配件等待半个月仍无着落。据…",
+    "evidencePhrases": [
+      "故障",
+      "失效",
+      "维修"
+    ],
+    "evidenceStatus": "reported_or_quoted_claim_not_verified",
+    "issueTypes": [
+      "function_failure_claim",
+      "refund_or_support_claim",
+      "needs_review"
+    ],
+    "classificationBasis": [
+      "names 小米SU7",
+      "contains 故障 (function_failure_claim) near the product name",
+      "contains 失效 (function_failure_claim) near the product name",
+      "contains 维修 (refund_or_support_claim) near the product name"
+    ],
+    "falsePositiveRisks": [
+      "possible_news_or_quote",
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "low",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "小米SU7",
+        "page": 1,
+        "positionInResponse": 2
+      },
+      {
+        "query": "小米SU7 故障",
+        "page": 1,
+        "positionInResponse": 1
+      },
+      {
+        "query": "小米SU7 质量问题",
+        "page": 1,
+        "positionInResponse": 1
+      },
+      {
+        "query": "小米SU7 售后",
+        "page": 1,
+        "positionInResponse": 1
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "5b9f351e-4994-4b3c-bdc3-f90b3a4dda6b",
+    "sameTextPostCount": 1,
+    "sameTextPostIds": [
+      "5371596242157829"
+    ]
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_1",
+    "brand": "小米",
+    "product": "小米SU7",
+    "matchedTerms": [
+      "SU7"
+    ],
+    "matchBasis": "short_alias_with_brand",
+    "postId": "5371589173708084",
+    "sourceUrl": "https://m.weibo.cn/detail/5371589173708084",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:53:33.648Z",
+    "sourcePublishedAt": "2026-12-02T00:09:00Z",
+    "sourcePublishedAtText": "44分钟前",
+    "evidenceTextZh": "小米一小部分手机、汽车涨价，怎么回事啊？不是小米全部手机、全部汽车都涨价，只有少数机型调价。1. 汽车：仅YU7 GT一款，2027年1月1日起涨价2万元当前38.99万起；明年1月1日后40.99万起。时间缓冲：2026年12月31日2…",
+    "evidencePhrases": [
+      "涨价"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "cost_or_value_concern",
+      "needs_review"
+    ],
+    "classificationBasis": [
+      "names the brand and short alias SU7",
+      "contains 涨价 (cost_or_value_concern)"
+    ],
+    "falsePositiveRisks": [
+      "possible_news_digest",
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "low",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "小米SU7",
+        "page": 1,
+        "positionInResponse": 6
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "5b9f351e-4994-4b3c-bdc3-f90b3a4dda6b",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_1",
+    "brand": "小米",
+    "product": "小米SU7",
+    "matchedTerms": [
+      "小米SU7"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5371447587373113",
+    "sourceUrl": "https://m.weibo.cn/detail/5371447587373113",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:53:37.164Z",
+    "sourcePublishedAt": "2026-12-01T14:46:00Z",
+    "sourcePublishedAtText": "12月01日 22:46",
+    "evidenceTextZh": "#汽车安全问题 #小米汽车安全 #尊界V800故障 2026年10月9号我～黑粉实在太坏了～之前小米Su7出现人命的那么大的安全隐患小米还一直在售卖没下架.这是双重标准看问题，一看…",
+    "evidencePhrases": [
+      "故障",
+      "坏了",
+      "安全隐患"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "function_failure_claim"
+    ],
+    "classificationBasis": [
+      "names 小米SU7",
+      "contains 故障 (function_failure_claim) near the product name",
+      "contains 坏了 (function_failure_claim) near the product name",
+      "contains 安全隐患 (function_failure_claim) near the product name"
+    ],
+    "falsePositiveRisks": [
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "medium",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "小米SU7 故障",
+        "page": 1,
+        "positionInResponse": 4
+      },
+      {
+        "query": "小米SU7",
+        "page": 2,
+        "positionInResponse": 5
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "2d284f50-d854-4e82-8475-d6c969d15ba7",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_1",
+    "brand": "小米",
+    "product": "小米SU7",
+    "matchedTerms": [
+      "SU7"
+    ],
+    "matchBasis": "short_alias_with_brand",
+    "postId": "5370361470524437",
+    "sourceUrl": "https://m.weibo.cn/detail/5370361470524437",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:53:43.73Z",
+    "sourcePublishedAt": "2026-11-28T14:50:00Z",
+    "sourcePublishedAtText": "11月28日 22:50",
+    "evidenceTextZh": "…军，反小米，所以今天KHL们开始给董明珠洗地，他们从不讲对错，只讲立场，坚信敌人的敌人就是朋友。张雪只是批评了Su7 ultra的风道处理的营销和售后问题，就被KHL们奉为反米的知名爱国高科技企业家。但实际上，张雪讲数据、讲赛道、讲质量、讲…",
+    "evidencePhrases": [
+      "售后"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "refund_or_support_claim",
+      "needs_review"
+    ],
+    "classificationBasis": [
+      "names the brand and short alias SU7",
+      "contains 售后 (refund_or_support_claim) near the product name"
+    ],
+    "falsePositiveRisks": [
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "low",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "小米SU7 质量问题",
+        "page": 1,
+        "positionInResponse": 4
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "49e8fc12-09cd-41ea-a317-0b2e20c545bf",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_1",
+    "brand": "小米",
+    "product": "小米SU7",
+    "matchedTerms": [
+      "小米SU7"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5369576385676609",
+    "sourceUrl": "https://m.weibo.cn/detail/5369576385676609",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:53:43.73Z",
+    "sourcePublishedAt": "2026-11-26T10:50:00Z",
+    "sourcePublishedAtText": "11月26日 18:50",
+    "evidenceTextZh": "…米 SU7、极氪 8X、本田雅阁等重磅车型集中亮相2. 小米 SU7 新增两座版和赛化宽体套件，价格可能大幅上涨3. 极氪 8X 纯电版续航预计 700-900 公里，对标腾势 N8L等车型4. 本田雅阁 2.0 油混回归，但眯眯眼造型引发",
+    "evidencePhrases": [
+      "等车"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "delivery_packaging_claim",
+      "needs_review"
+    ],
+    "classificationBasis": [
+      "names 小米SU7",
+      "contains 等车 (delivery_packaging_claim)"
+    ],
+    "falsePositiveRisks": [
+      "possible_news_digest",
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "low",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "小米SU7 质量问题",
+        "page": 1,
+        "positionInResponse": 6
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "49e8fc12-09cd-41ea-a317-0b2e20c545bf",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_1",
+    "brand": "小米",
+    "product": "小米SU7",
+    "matchedTerms": [
+      "小米SU7"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5366619259536316",
+    "sourceUrl": "https://m.weibo.cn/detail/5366619259536316",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:53:43.73Z",
+    "sourcePublishedAt": "2026-11-18T07:00:00Z",
+    "sourcePublishedAtText": "11月18日 15:00",
+    "evidenceTextZh": "#车主投诉#【小米SU7贯穿尾灯内部存裂纹售后无检测报告拒保】车主谭女士向汽车门网投诉称，她于2026年7月18日购买了一辆小米SU7…",
+    "evidencePhrases": [
+      "售后",
+      "投诉",
+      "质保"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "refund_or_support_claim"
+    ],
+    "classificationBasis": [
+      "names 小米SU7",
+      "contains 售后 (refund_or_support_claim) near the product name",
+      "contains 投诉 (refund_or_support_claim) near the product name",
+      "contains 售后 (refund_or_support_claim)",
+      "contains 质保 (refund_or_support_claim)"
+    ],
+    "falsePositiveRisks": [
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "medium",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "小米SU7 质量问题",
+        "page": 1,
+        "positionInResponse": 10
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "49e8fc12-09cd-41ea-a317-0b2e20c545bf",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_2",
+    "brand": "特斯拉",
+    "product": "Model Y",
+    "matchedTerms": [
+      "Model Y",
+      "特斯拉Model Y",
+      "ModelY"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5371560561214912",
+    "sourceUrl": "https://m.weibo.cn/detail/5371560561214912",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:53:51.377Z",
+    "sourcePublishedAt": "2026-12-01T22:14:00Z",
+    "sourcePublishedAtText": "今天06:14",
+    "evidenceTextZh": "新款特斯拉Model Y的后排按键没反应，就是座椅坏了吗？未必。这条空间观察按欧洲市场二〇二五年起的现行五座版手册来讲，把后排当成…",
+    "evidencePhrases": [
+      "没反应",
+      "坏了吗"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "function_failure_claim",
+      "comparison_or_question",
+      "needs_review"
+    ],
+    "classificationBasis": [
+      "names Model Y / 特斯拉Model Y / ModelY",
+      "contains 没反应 (function_failure_claim) near the product name",
+      "contains 坏了吗 (comparison_or_question) near the product name"
+    ],
+    "falsePositiveRisks": [
+      "possible_explainer_or_guide",
+      "text_truncated",
+      "negated_cue_present"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "low",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "Model Y",
+        "page": 1,
+        "positionInResponse": 5
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "cc163c53-5cf2-4350-8c23-59f91ca4c2da",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_2",
+    "brand": "特斯拉",
+    "product": "Model Y",
+    "matchedTerms": [
+      "Model Y",
+      "ModelY"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5371559921583310",
+    "sourceUrl": "https://m.weibo.cn/detail/5371559921583310",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:53:51.377Z",
+    "sourcePublishedAt": "2026-12-01T22:12:00Z",
+    "sourcePublishedAtText": "今天06:12",
+    "evidenceTextZh": "按不动，不等于坏了｜Model Y 后排放倒】新款 Model Y 的后排靠背按下去没反应，第一反应往往是“坏了”。这一集用黑白默片的方式，把这个误会拆成三幕。第一幕：你的后排是哪…",
+    "evidencePhrases": [
+      "没反应",
+      "坏了"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "function_failure_claim",
+      "needs_review"
+    ],
+    "classificationBasis": [
+      "names Model Y / ModelY",
+      "contains 没反应 (function_failure_claim) near the product name",
+      "contains 坏了 (function_failure_claim) near the product name"
+    ],
+    "falsePositiveRisks": [
+      "possible_explainer_or_guide",
+      "text_truncated",
+      "negated_cue_present"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "low",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "Model Y",
+        "page": 1,
+        "positionInResponse": 6
+      },
+      {
+        "query": "Model Y",
+        "page": 2,
+        "positionInResponse": 3
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "cc163c53-5cf2-4350-8c23-59f91ca4c2da",
+    "sameTextPostCount": 1,
+    "sameTextPostIds": [
+      "5371554608448430"
+    ]
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_2",
+    "brand": "特斯拉",
+    "product": "Model Y",
+    "matchedTerms": [
+      "Model Y",
+      "特斯拉Model Y",
+      "ModelY"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5371396888726121",
+    "sourceUrl": "https://m.weibo.cn/detail/5371396888726121",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:53:53.597Z",
+    "sourcePublishedAt": "2026-12-01T11:24:00Z",
+    "sourcePublishedAtText": "12月01日 19:24",
+    "evidenceTextZh": "…又报安全系统故障】#特斯拉回应新车故障补偿争议##车主称特斯拉在媒体介入后撤回方案#近日，郑州任先生向记者反映，11月23日，他新提的特斯拉Model Y，24日充电时先后换三处充电桩均无法充电，售后称零部件信号匹配异常致超充失效。车辆拖至",
+    "evidencePhrases": [
+      "失效",
+      "故障",
+      "售后"
+    ],
+    "evidenceStatus": "reported_or_quoted_claim_not_verified",
+    "issueTypes": [
+      "function_failure_claim",
+      "refund_or_support_claim",
+      "needs_review"
+    ],
+    "classificationBasis": [
+      "names Model Y / 特斯拉Model Y / ModelY",
+      "contains 失效 (function_failure_claim)",
+      "contains 故障 (function_failure_claim)",
+      "contains 售后 (refund_or_support_claim) near the product name",
+      "contains 失效 (function_failure_claim) near the product name"
+    ],
+    "falsePositiveRisks": [
+      "possible_news_or_quote",
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "low",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "Model Y 故障",
+        "page": 1,
+        "positionInResponse": 8
+      },
+      {
+        "query": "Model Y 售后",
+        "page": 1,
+        "positionInResponse": 2
+      },
+      {
+        "query": "Model Y 故障",
+        "page": 2,
+        "positionInResponse": 1
+      },
+      {
+        "query": "Model Y 售后",
+        "page": 2,
+        "positionInResponse": 1
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "20d95e92-761a-4def-bfe6-a6ff11114394",
+    "sameTextPostCount": 15,
+    "sameTextPostIds": [
+      "5371392012586012",
+      "5371391218287398",
+      "5371381958576405",
+      "5371377465164544",
+      "5371374467026321",
+      "5371374425869250",
+      "5371374304496842",
+      "5371374111820574",
+      "5371373522518955",
+      "5371372894159033",
+      "5371372679201048",
+      "5371372511430823",
+      "5371372377475445",
+      "5371372253479237",
+      "5371371980851321"
+    ]
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_2",
+    "brand": "特斯拉",
+    "product": "Model Y",
+    "matchedTerms": [
+      "Model Y",
+      "特斯拉Model Y",
+      "ModelY"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5280645917705571",
+    "sourceUrl": "https://m.weibo.cn/detail/5280645917705571",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:54:15.839Z",
+    "sourcePublishedAt": "2026-03-26T01:12:00Z",
+    "sourcePublishedAtText": "03月26日 09:12",
+    "evidenceTextZh": "【淘宝】7天无理由退货O网页链接tG-#22>lD 「适用于特斯拉Model Y 干碳纤维前杠风刀改装保险杠雾灯…",
+    "evidencePhrases": [
+      "退货"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "refund_or_support_claim",
+      "needs_review"
+    ],
+    "classificationBasis": [
+      "names Model Y / 特斯拉Model Y / ModelY",
+      "contains 退货 (refund_or_support_claim) near the product name"
+    ],
+    "falsePositiveRisks": [
+      "possible_ad_or_listing"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "low",
+    "needsHumanReview": true,
+    "textTruncated": false,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "Model Y 退货",
+        "page": 1,
+        "positionInResponse": 1
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "926ccc99-66b8-4bc3-be28-dd2e87fd79ff",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_2",
+    "brand": "特斯拉",
+    "product": "Model Y",
+    "matchedTerms": [
+      "Model Y",
+      "ModelY"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5183730711007589",
+    "sourceUrl": "https://m.weibo.cn/detail/5183730711007589",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:54:15.839Z",
+    "sourcePublishedAt": "2025-07-01T14:46:00Z",
+    "sourcePublishedAtText": "2025年07月01日 22:46",
+    "evidenceTextZh": "…电池回收材料能再造9000多辆Model Y近日，社交媒体上#充电宝 退不了#的话题热度持续攀升，引发网友广泛讨论。不少消费者因担忧充电宝存在安全隐患而提出退货请求，却遭遇快递公司拒收的困扰。与此同时，民航局规定自6月28日起，明确禁止无3…",
+    "evidencePhrases": [
+      "安全隐患",
+      "退货"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "function_failure_claim",
+      "refund_or_support_claim"
+    ],
+    "classificationBasis": [
+      "names Model Y / ModelY",
+      "contains 安全隐患 (function_failure_claim)",
+      "contains 退货 (refund_or_support_claim)"
+    ],
+    "falsePositiveRisks": [
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "medium",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "Model Y 退货",
+        "page": 1,
+        "positionInResponse": 5
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "926ccc99-66b8-4bc3-be28-dd2e87fd79ff",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_1",
+    "brand": "小米",
+    "product": "小米SU7",
+    "matchedTerms": [
+      "小米SU7"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5364991519621765",
+    "sourceUrl": "https://m.weibo.cn/detail/5364991519621765",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:54:24.591Z",
+    "sourcePublishedAt": "2026-11-13T19:11:00Z",
+    "sourcePublishedAtText": "11月14日 03:11",
+    "evidenceTextZh": "6.48 复制打开抖音，看看【我chaov 刹车你给我换好的啊！的图文作品】小米su7智能助力器模块故障。1月7日系统提示故障...O网页链接[邮箱] 05/03 ZZz:/ :6pm",
+    "evidencePhrases": [
+      "故障"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "function_failure_claim"
+    ],
+    "classificationBasis": [
+      "names 小米SU7",
+      "contains 故障 (function_failure_claim) near the product name"
+    ],
+    "falsePositiveRisks": [],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "high",
+    "needsHumanReview": false,
+    "textTruncated": false,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "小米SU7 故障",
+        "page": 2,
+        "positionInResponse": 1
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "156d5638-7230-4d51-a3c3-355f5b3a6e6a",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_1",
+    "brand": "小米",
+    "product": "小米SU7",
+    "matchedTerms": [
+      "小米SU7"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5362679352395018",
+    "sourceUrl": "https://m.weibo.cn/detail/5362679352395018",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:54:24.591Z",
+    "sourcePublishedAt": "2026-11-07T10:04:00Z",
+    "sourcePublishedAtText": "11月07日 18:04",
+    "evidenceTextZh": "必须发微博好好表扬！今天开我的小米SU7准备出门办一件特别重要的事，临出发才发现轮胎扎钉漏气直接瘪了趴窝，瞬间慌了神，时间卡得很紧，一旦耽误，很麻烦。赶紧联系了小米上门服务，跟师傅说明情况之后，…",
+    "evidencePhrases": [
+      "趴窝"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "function_failure_claim",
+      "needs_review"
+    ],
+    "classificationBasis": [
+      "names 小米SU7",
+      "contains 趴窝 (function_failure_claim) near the product name"
+    ],
+    "falsePositiveRisks": [
+      "possible_praise_post",
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "low",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "小米SU7 故障",
+        "page": 2,
+        "positionInResponse": 7
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "156d5638-7230-4d51-a3c3-355f5b3a6e6a",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_1",
+    "brand": "小米",
+    "product": "小米SU7",
+    "matchedTerms": [
+      "小米SU7"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5362326266973686",
+    "sourceUrl": "https://m.weibo.cn/detail/5362326266973686",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:54:24.591Z",
+    "sourcePublishedAt": "2026-11-06T10:41:00Z",
+    "sourcePublishedAtText": "11月06日 18:41",
+    "evidenceTextZh": "#小米SU7售后体验#小米汽车龙泉服务中心#雷军必须来夸夸小米售后！🚗开车的时候发现底盘有异响，心里一下子揪起来了，第一时间联系售后小哥。小哥特别有耐心，线…",
+    "evidencePhrases": [
+      "售后",
+      "异响"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "function_failure_claim",
+      "refund_or_support_claim",
+      "needs_review"
+    ],
+    "classificationBasis": [
+      "names 小米SU7",
+      "contains 售后 (refund_or_support_claim) near the product name",
+      "contains 异响 (function_failure_claim) near the product name",
+      "contains 售后 (refund_or_support_claim)"
+    ],
+    "falsePositiveRisks": [
+      "possible_praise_post",
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "low",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "小米SU7 故障",
+        "page": 2,
+        "positionInResponse": 8
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "156d5638-7230-4d51-a3c3-355f5b3a6e6a",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_1",
+    "brand": "小米",
+    "product": "小米SU7",
+    "matchedTerms": [
+      "小米SU7"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5361946566067837",
+    "sourceUrl": "https://m.weibo.cn/detail/5361946566067837",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:54:24.591Z",
+    "sourcePublishedAt": "2026-11-05T09:32:00Z",
+    "sourcePublishedAtText": "11月05日 17:32",
+    "evidenceTextZh": "首发车主，家用真的很香，家里还有个小米su7首发版，儿子更喜欢坐乐道，目前5万公里遇到的唯一一个故障就是高位刹车灯不亮了",
+    "evidencePhrases": [
+      "故障"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "function_failure_claim"
+    ],
+    "classificationBasis": [
+      "names 小米SU7",
+      "contains 故障 (function_failure_claim) near the product name"
+    ],
+    "falsePositiveRisks": [
+      "repost"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "high",
+    "needsHumanReview": false,
+    "textTruncated": false,
+    "isRepost": true,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "小米SU7 故障",
+        "page": 2,
+        "positionInResponse": 10
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "156d5638-7230-4d51-a3c3-355f5b3a6e6a",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_1",
+    "brand": "小米",
+    "product": "小米SU7",
+    "matchedTerms": [
+      "小米SU7"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5363403843437932",
+    "sourceUrl": "https://m.weibo.cn/detail/5363403843437932",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:54:26.578Z",
+    "sourcePublishedAt": "2026-11-09T10:03:00Z",
+    "sourcePublishedAtText": "11月09日 18:03",
+    "evidenceTextZh": "#自己出钱买小米车男友反对##情感热点创作激励计划#女生全款打算入手小米SU7，却遭到男友强烈反对，他执意推荐BBA燃油车，这件事在网上引发热议。女生明确说明车是自己出资购买，只是单纯喜欢小米SU7，想要前去试驾。可男友一句“真懂车…",
+    "evidencePhrases": [
+      "发热"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "usability_feature_request"
+    ],
+    "classificationBasis": [
+      "names 小米SU7",
+      "contains 发热 (usability_feature_request) near the product name"
+    ],
+    "falsePositiveRisks": [
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "medium",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "小米SU7 质量问题",
+        "page": 2,
+        "positionInResponse": 8
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "d3041beb-3104-49cb-bd11-41f076cc6960",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_1",
+    "brand": "小米",
+    "product": "小米SU7",
+    "matchedTerms": [
+      "小米SU7"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5238245814440452",
+    "sourceUrl": "https://m.weibo.cn/detail/5238245814440452",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:54:54.548Z",
+    "sourcePublishedAt": "2025-11-29T01:09:00Z",
+    "sourcePublishedAtText": "2025年11月29日 09:09",
+    "evidenceTextZh": "科技动态京东调整京豆规则：2026年起，京豆有效期最长180天，特定活动获取的京豆有效期1-180天不等，订单取消或退货时可退回有效期内京豆。小米汽车第50万辆下线：雷军感谢北京产业支持，小米SU7创全球新能源…",
+    "evidencePhrases": [
+      "退货"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "refund_or_support_claim"
+    ],
+    "classificationBasis": [
+      "names 小米SU7",
+      "contains 退货 (refund_or_support_claim) near the product name"
+    ],
+    "falsePositiveRisks": [
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "medium",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "小米SU7 退货",
+        "page": 2,
+        "positionInResponse": 6
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "9a304dcf-7258-4dc7-94a2-9ce86b873a22",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_2",
+    "brand": "特斯拉",
+    "product": "Model Y",
+    "matchedTerms": [
+      "Model Y",
+      "ModelY"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5174461972091278",
+    "sourceUrl": "https://m.weibo.cn/detail/5174461972091278",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:55:05.529Z",
+    "sourcePublishedAt": "2025-06-06T00:55:00Z",
+    "sourcePublishedAtText": "2025年06月06日 08:55",
+    "evidenceTextZh": "…次纳入2025年新能源汽车下乡活动目录。特斯拉2024年全球销量下滑至178.92万辆，中国市场销量亦有所下降。2️⃣ 张雪峰团队高考预测卷出现错题，客服承认错误但拒绝退货退款，引发争议。3️⃣ 海尔CEO周云杰表示欢迎更多企业竞争，认为竞",
+    "evidencePhrases": [
+      "客服",
+      "拒绝退",
+      "退款"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "refund_or_support_claim",
+      "needs_review"
+    ],
+    "classificationBasis": [
+      "names Model Y / ModelY",
+      "contains 客服 (refund_or_support_claim)",
+      "contains 拒绝退 (refund_or_support_claim)",
+      "contains 退款 (refund_or_support_claim)"
+    ],
+    "falsePositiveRisks": [
+      "possible_news_digest",
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "low",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "Model Y 退货",
+        "page": 2,
+        "positionInResponse": 1
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "d0f908a5-e00f-414d-b113-ca69ca01cc79",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_2",
+    "brand": "特斯拉",
+    "product": "Model Y",
+    "matchedTerms": [
+      "Model Y",
+      "ModelY"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5143651387182223",
+    "sourceUrl": "https://m.weibo.cn/detail/5143651387182223",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:55:05.529Z",
+    "sourcePublishedAt": "2025-03-13T00:25:00Z",
+    "sourcePublishedAtText": "2025年03月13日 08:25",
+    "evidenceTextZh": "…的成绩单看着挺唬人，但仔细想想——这可是焕新版Model Y刚上市的血脉觉醒期啊！要我说这数字就跟学霸考了90分还哭丧脸似的，放别人身上能笑醒，搁特斯拉这儿怕是连及格线都没摸到！听说现在展厅里看热闹的多掏钱包的少，退订率都快赶上双十一退货率",
+    "evidencePhrases": [
+      "退货"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "refund_or_support_claim",
+      "needs_review"
+    ],
+    "classificationBasis": [
+      "names Model Y / ModelY",
+      "contains 退货 (refund_or_support_claim)"
+    ],
+    "falsePositiveRisks": [
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "low",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "Model Y 退货",
+        "page": 2,
+        "positionInResponse": 6
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "d0f908a5-e00f-414d-b113-ca69ca01cc79",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_2",
+    "brand": "特斯拉",
+    "product": "Model Y",
+    "matchedTerms": [
+      "Model Y",
+      "特斯拉Model Y",
+      "ModelY"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5368084527579466",
+    "sourceUrl": "https://m.weibo.cn/detail/5368084527579466",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:55:19.364Z",
+    "sourcePublishedAt": "2026-11-22T08:02:00Z",
+    "sourcePublishedAtText": "11月22日 16:02",
+    "evidenceTextZh": "德国官方检测：Model Y两年可靠性垫底，悬架缺陷率18.5%远超同级销量可以证明一款车有多受欢迎，但销量还真没发证明它有多可靠。Model…",
+    "evidencePhrases": [
+      "缺陷"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "other_issue_claim",
+      "needs_review"
+    ],
+    "classificationBasis": [
+      "names Model Y / 特斯拉Model Y / ModelY",
+      "contains 缺陷 (other_issue_claim) near the product name"
+    ],
+    "falsePositiveRisks": [
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "low",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "Model Y 质量问题",
+        "page": 1,
+        "positionInResponse": 4
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "83dc1d8b-8c38-4160-8b70-526685924c86",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  },
+  {
+    "recordType": "product_issue_observation",
+    "targetProductId": "product_2",
+    "brand": "特斯拉",
+    "product": "Model Y",
+    "matchedTerms": [
+      "Model Y",
+      "特斯拉Model Y",
+      "ModelY"
+    ],
+    "matchBasis": "explicit_product_or_alias",
+    "postId": "5359772892398103",
+    "sourceUrl": "https://m.weibo.cn/detail/5359772892398103",
+    "sourceUrlVerified": true,
+    "sourceRetrievedAt": "2026-12-02T00:55:34.501Z",
+    "sourcePublishedAt": "2026-10-30T09:35:00Z",
+    "sourcePublishedAtText": "10月30日 17:35",
+    "evidenceTextZh": "#车主投诉#【特斯拉Model Y贯穿日行灯起雾进水门店判定外力因素拒质保】车主吴先生向汽车门网投诉称，他于2025年12月29日购买了一辆Model Y 2025…",
+    "evidencePhrases": [
+      "质保",
+      "投诉"
+    ],
+    "evidenceStatus": "public_post_claim_not_verified",
+    "issueTypes": [
+      "refund_or_support_claim"
+    ],
+    "classificationBasis": [
+      "names Model Y / 特斯拉Model Y / ModelY",
+      "contains 质保 (refund_or_support_claim) near the product name",
+      "contains 投诉 (refund_or_support_claim) near the product name"
+    ],
+    "falsePositiveRisks": [
+      "text_truncated"
+    ],
+    "classificationMethod": "heuristics_zh_v1",
+    "taxonomyVersion": "weibo-product-issues-v1",
+    "confidence": "medium",
+    "needsHumanReview": true,
+    "textTruncated": true,
+    "isRepost": false,
+    "sourceCoverage": "sampled_search_results",
+    "origins": [
+      {
+        "query": "Model Y 质量问题",
+        "page": 2,
+        "positionInResponse": 6
+      }
+    ],
+    "scope": "product_not_person",
+    "provider": "TikHub",
+    "providerRequestId": "48672c8d-4526-4c0a-9ea9-53d07d043b7b",
+    "sameTextPostCount": 0,
+    "sameTextPostIds": []
+  }
+]
